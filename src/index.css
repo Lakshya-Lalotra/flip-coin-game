@@ -1,0 +1,111 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.body-container {
+ background-color: #404A65;
+ width: 100%;
+ min-height: 100vh;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 40px;
+}
+
+.header-title{
+  text-align: center;
+}
+
+.kanit-heading{
+  font-size: 64px;
+  font-family: 'Kanit', sans-serif;
+  font-weight: 600;
+  color: #ECEDF0;
+  text-shadow: 2px 2px 0px #35383f;
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: #35383f;
+  margin: 0;
+}
+
+
+.describe-div{
+  text-align: center;
+}
+
+.kanit-subheading{
+  font-size: 24px;
+  font-family: 'Kanit', sans-serif;
+  font-weight: 500;
+  color: #ECEDF0;
+  margin: 0;
+}
+
+.coin-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.coin-image{
+  width: 200px;
+  height: 200px;
+  filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3));
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.coin-image:hover{
+  transform: scale(1.05);
+}
+
+.result-text{
+  font-size: 24px;
+  font-family: 'Kanit', sans-serif;
+  font-weight: 500;
+  color: #ECEDF0;
+  text-align: center;
+}
+
+.coin-shadow{
+  width: 200px;
+  height: 200px;
+  filter: drop-shadow(0px 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.button-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1F6FB0;
+  color: #ECEDF0;
+  border: none;
+  border-radius: 8px;
+  padding: 15px 30px;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.button-container:hover{
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.kanit-button{
+  font-size: 20px;
+  font-family: 'Kanit', sans-serif;
+  font-weight: 600;
+  color: #ECEDF0;
+  text-transform: uppercase;
+}
